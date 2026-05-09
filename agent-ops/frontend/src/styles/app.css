@@ -1,0 +1,74 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f5; color: #1a1a1a; }
+.app { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+/* Header */
+.app-header { display: flex; align-items: center; gap: 12px; padding: 20px 0; }
+.app-header h1 { font-size: 24px; }
+.subtitle { color: #888; font-size: 14px; }
+.status-dot { width: 10px; height: 10px; border-radius: 50%; margin-left: auto; }
+.status-dot.green { background: #22c55e; }
+.status-dot.red { background: #ef4444; }
+
+/* Tabs */
+.tabs { display: flex; gap: 4px; margin-bottom: 20px; background: #e5e5e5; border-radius: 10px; padding: 4px; }
+.tab { flex: 1; padding: 10px; border: none; border-radius: 8px; cursor: pointer; font-size: 14px; background: transparent; }
+.tab.active { background: white; font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+
+/* Dashboard Cards */
+.cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 24px; }
+.card { background: white; border-radius: 12px; padding: 16px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.card-num { font-size: 28px; font-weight: 700; }
+.card-label { font-size: 12px; color: #888; margin-top: 4px; }
+.card.green .card-num { color: #22c55e; }
+.card.yellow .card-num { color: #f59e0b; }
+.card.red .card-num { color: #ef4444; }
+
+/* Agent mini */
+.agent-mini-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.agent-mini { display: flex; align-items: center; gap: 8px; background: white; border-radius: 8px; padding: 10px 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+.agent-dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; }
+.agent-mini.error .agent-dot { background: #ef4444; }
+.agent-role { font-size: 11px; color: #888; padding: 2px 6px; background: #f0f0f0; border-radius: 4px; }
+.agent-stats { margin-left: auto; font-size: 12px; color: #999; }
+
+/* Agent Panel */
+.agent-panel { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.agent-card { background: white; border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.agent-card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.agent-card-header h3 { font-size: 16px; }
+.status-badge { font-size: 10px; text-transform: uppercase; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+.status-badge.idle { background: #dcfce7; color: #166534; }
+.status-badge.busy { background: #dbeafe; color: #1e40af; }
+.status-badge.error { background: #fee2e2; color: #991b1b; }
+.role-tag { font-size: 11px; background: #f0f0f0; padding: 2px 6px; border-radius: 4px; color: #666; }
+.stat-row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 13px; border-bottom: 1px solid #f5f5f5; }
+.stat-row:last-child { border: none; }
+.caps { color: #888; font-size: 11px; }
+
+/* Task Form */
+.task-form { background: white; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.task-form h3 { margin-bottom: 12px; }
+.form-row { margin-bottom: 10px; }
+.form-row input, .form-row textarea { width: 100%; padding: 10px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px; }
+.form-row.inline { display: flex; align-items: center; gap: 10px; }
+.form-row.inline select { padding: 8px 12px; border: 1px solid #e0e0e0; border-radius: 8px; }
+.form-row.inline button { margin-left: auto; padding: 10px 24px; background: #1a1a1a; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 14px; }
+.form-row.inline button:disabled { opacity: 0.5; }
+
+/* Task List */
+.task-list { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.task-list h3 { margin-bottom: 12px; }
+.empty { color: #999; text-align: center; padding: 30px; }
+.task-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #f0f0f0; }
+.task-item:last-child { border: none; }
+.task-left { display: flex; align-items: center; gap: 10px; }
+.task-status { font-size: 11px; padding: 2px 8px; border-radius: 4px; font-weight: 600; }
+.task-status.green { background: #dcfce7; color: #166534; }
+.task-status.yellow { background: #fef3c7; color: #92400e; }
+.task-status.blue { background: #dbeafe; color: #1e40af; }
+.task-status.red { background: #fee2e2; color: #991b1b; }
+.task-title { font-size: 14px; }
+.task-right { display: flex; align-items: center; gap: 8px; }
+.task-agent { font-size: 12px; color: #666; }
+.task-id { font-size: 11px; color: #bbb; font-family: monospace; }
